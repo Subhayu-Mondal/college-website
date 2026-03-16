@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Horizon College</title>
+    <link rel="stylesheet" href="assests/css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-container">
+        <div class="logo">Horizon<span>College</span></div>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label">
+          <span></span>
+        </label>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="courses.html">Courses</a>
+          <a href="events.html">Events</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="downloads.html">Downloads</a>
+          <a href="contact.html">Contact</a>
+          <a href="login.html" class="active">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Login Section -->
+    <section class="auth-section">
+      <div class="auth-card">
+        <div class="auth-header">
+          <h1>Welcome Back</h1>
+          <p>Sign in to access your student portal</p>
+        </div>
+        <form class="auth-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="email"
+              >Email or Student ID <span class="required">*</span></label
+            >
+            <input
+              type="text"
+              id="email"
+              name="email"
+              placeholder="Enter your email or student ID"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="password"
+              >Password <span class="required">*</span></label
+            >
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+          <div class="form-options">
+            <label class="checkbox-label">
+              <input type="checkbox" name="remember" /> Remember me
+            </label>
+            <a href="#" class="forgot-link">Forgot Password?</a>
+          </div>
+          <button type="submit" class="submit-btn">Sign In</button>
+        </form>
+        <div class="auth-footer">
+          <p>
+            Don't have an account? <a href="register.html">Register here</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h4>Horizon College</h4>
+          <p>Empowering minds, shaping futures since 1985.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Programs</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Support</h4>
+          <div class="footer-links">
+            <a href="#">Help Center</a>
+            <a href="#">IT Support</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Us</h4>
+          <p>Phone: +91 80 1234 5678<br />Email: support@horizoncollege.edu</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Horizon College. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - Horizon College</title>
+    <link rel="stylesheet" href="assests/css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-container">
+        <div class="logo">Horizon<span>College</span></div>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label">
+          <span></span>
+        </label>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="courses.html">Courses</a>
+          <a href="events.html">Events</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="downloads.html">Downloads</a>
+          <a href="contact.html">Contact</a>
+          <a href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <h1>Apply for Admission</h1>
+      <p>Start your journey at Horizon College</p>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="contact-section">
+      <div class="container text-center">
+        <h2 class="section-title">Registration Form</h2>
+        <p class="section-subtitle">
+          Fill in your details to create an applicant account
+        </p>
+      </div>
+      <form class="contact-form" action="#" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstname"
+              >First Name <span class="required">*</span></label
+            >
+            <input
+              type="text"
+              id="firstname"
+              name="firstname"
+              placeholder="Enter your first name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="lastname"
+              >Last Name <span class="required">*</span></label
+            >
+            <input
+              type="text"
+              id="lastname"
+              name="lastname"
+              placeholder="Enter your last name"
+              required
+            />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email"
+              >Email Address <span class="required">*</span></label
+            >
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+            <small class="helper-text">You'll use this to log in</small>
+          </div>
+          <div class="form-group">
+            <label for="phone"
+              >Phone Number <span class="required">*</span></label
+            >
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="Enter your phone number"
+              required
+            />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="dob"
+              >Date of Birth <span class="required">*</span></label
+            >
+            <input type="date" id="dob" name="dob" required />
+          </div>
+          <div class="form-group">
+            <label for="gender">Gender <span class="required">*</span></label>
+            <select id="gender" name="gender" required>
+              <option value="" disabled selected>-- Select --</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="program"
+            >Program of Interest <span class="required">*</span></label
+          >
+          <select id="program" name="program" required>
+            <option value="" disabled selected>-- Select a program --</option>
+            <optgroup label="Undergraduate">
+              <option value="btech-cse">B.Tech Computer Science</option>
+              <option value="btech-ece">
+                B.Tech Electronics & Communication
+              </option>
+              <option value="btech-mech">B.Tech Mechanical Engineering</option>
+              <option value="bsc-biotech">B.Sc Biotechnology</option>
+              <option value="bcom">B.Com (Honours)</option>
+              <option value="bsc-it">B.Sc Information Technology</option>
+            </optgroup>
+            <optgroup label="Postgraduate">
+              <option value="mba">MBA - General Management</option>
+              <option value="mtech-ai">M.Tech AI & Machine Learning</option>
+              <option value="msc-biotech">M.Sc Biotechnology</option>
+            </optgroup>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="address">Address</label>
+          <textarea
+            id="address"
+            name="address"
+            placeholder="Enter your full address"
+            rows="3"
+          ></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="password"
+              >Password <span class="required">*</span></label
+            >
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Create a password"
+              required
+            />
+            <small class="helper-text">Minimum 8 characters</small>
+          </div>
+          <div class="form-group">
+            <label for="confirm-password"
+              >Confirm Password <span class="required">*</span></label
+            >
+            <input
+              type="password"
+              id="confirm-password"
+              name="confirm-password"
+              placeholder="Re-enter your password"
+              required
+            />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" name="terms" required />
+            I agree to the
+            <a href="#" style="color: var(--color-primary)"
+              >Terms and Conditions</a
+            >
+            and
+            <a href="#" style="color: var(--color-primary)">Privacy Policy</a>
+          </label>
+        </div>
+        <button type="submit" class="submit-btn">Create Account</button>
+      </form>
+      <div class="auth-footer" style="text-align: center; margin-top: 24px">
+        <p>
+          Already have an account?
+          <a
+            href="login.html"
+            style="color: var(--color-primary); font-weight: 600"
+            >Sign in here</a
+          >
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h4>Horizon College</h4>
+          <p>
+            Empowering minds, shaping futures since 1985. A premier institution
+            committed to excellence in education.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Programs</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Resources</h4>
+          <div class="footer-links">
+            <a href="downloads.html">Downloads</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="login.html">Student Portal</a>
+            <a href="#">Career</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Us</h4>
+          <p>123 Education Lane<br />Knowledge City, IN 560001</p>
+          <p>Phone: +91 80 1234 5678<br />Email: info@horizoncollege.edu</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Horizon College. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

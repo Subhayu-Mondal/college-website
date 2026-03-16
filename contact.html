@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Horizon College</title>
+    <link rel="stylesheet" href="assests/css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-container">
+        <div class="logo">Horizon<span>College</span></div>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label">
+          <span></span>
+        </label>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="courses.html">Courses</a>
+          <a href="events.html">Events</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="downloads.html">Downloads</a>
+          <a href="contact.html" class="active">Contact</a>
+          <a href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <h1>Get In Touch</h1>
+      <p>
+        We'd love to hear from you. Reach out with any questions or inquiries.
+      </p>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="contact-info-section">
+      <div class="contact-info-grid">
+        <div class="contact-info-card">
+          <div class="contact-info-icon">📍</div>
+          <h3>Our Location</h3>
+          <p>
+            123 Education Lane<br />Knowledge City, Karnataka<br />India -
+            560001
+          </p>
+        </div>
+        <div class="contact-info-card">
+          <div class="contact-info-icon">📞</div>
+          <h3>Phone Numbers</h3>
+          <p>
+            Main: +91 80 1234 5678<br />Admissions: +91 80 1234 5679<br />Placements:
+            +91 80 1234 5680
+          </p>
+        </div>
+        <div class="contact-info-card">
+          <div class="contact-info-icon">✉️</div>
+          <h3>Email Addresses</h3>
+          <p>
+            General: info@horizoncollege.edu<br />Admissions:
+            admissions@horizoncollege.edu<br />Support:
+            support@horizoncollege.edu
+          </p>
+        </div>
+        <div class="contact-info-card">
+          <div class="contact-info-icon">🕐</div>
+          <h3>Office Hours</h3>
+          <p>
+            Monday - Friday: 9 AM - 5 PM<br />Saturday: 9 AM - 1 PM<br />Sunday:
+            Closed
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-section">
+      <div class="container text-center">
+        <h2 class="section-title">Send Us a Message</h2>
+        <p class="section-subtitle">
+          Fill out the form below and we'll respond within 24 hours
+        </p>
+      </div>
+      <form class="contact-form" action="#" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullname"
+              >Full Name <span class="required">*</span></label
+            >
+            <input
+              type="text"
+              id="fullname"
+              name="fullname"
+              placeholder="e.g., Subhayu Mondal"
+              required
+            />
+            <small class="helper-text">Enter your first and last name</small>
+          </div>
+          <div class="form-group">
+            <label for="email"
+              >Email Address <span class="required">*</span></label
+            >
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="e.g., subhayu@example.com"
+              required
+            />
+            <small class="helper-text">We'll never share your email</small>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="e.g., +91 98765 43210"
+            />
+            <small class="helper-text">Optional - for faster response</small>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject <span class="required">*</span></label>
+            <select id="subject" name="subject" required>
+              <option value="" disabled selected>-- Choose a topic --</option>
+              <option value="admission">Admission Inquiry</option>
+              <option value="academics">Academics</option>
+              <option value="placements">Placements</option>
+              <option value="hostel">Hostel & Accommodation</option>
+              <option value="fees">Fees & Scholarships</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message"
+            >Your Message <span class="required">*</span></label
+          >
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Type your message here..."
+            required
+          ></textarea>
+          <small class="helper-text">Minimum 20 characters</small>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" style="background: var(--color-bg)">
+      <h2 class="section-title text-center">Common Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How can I schedule a campus visit?</summary>
+          <p>
+            You can schedule a campus visit by calling our admissions office at
+            +91 80 1234 5679 or by filling out the contact form above with
+            "Campus Visit" as the subject. We conduct guided tours on weekdays
+            between 10 AM and 3 PM.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>What documents are required for admission?</summary>
+          <p>
+            Required documents include: 10th and 12th mark sheets, transfer
+            certificate, migration certificate (if applicable), passport-size
+            photographs, ID proof, and category certificate (if applicable).
+            Visit our Downloads page for the complete checklist.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>Is transportation facility available?</summary>
+          <p>
+            Yes, we provide bus services covering major routes across the city.
+            Routes and schedules are available at the administrative office. Bus
+            fee is charged separately from tuition fees.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h4>Horizon College</h4>
+          <p>
+            Empowering minds, shaping futures since 1985. A premier institution
+            committed to excellence in education.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Programs</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Resources</h4>
+          <div class="footer-links">
+            <a href="downloads.html">Downloads</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="login.html">Student Portal</a>
+            <a href="#">Career</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Us</h4>
+          <p>123 Education Lane<br />Knowledge City, IN 560001</p>
+          <p>Phone: +91 9647360013<br />Email: info@horizoncollege.edu</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Horizon College. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
